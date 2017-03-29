@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.1.28.0" projectFile="D:\Users\Tobias\Source\Repos\PDFiumSharp\Documentation\Documentation.shfbproj" started="29.03.2017 17:20:08">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.1.28.0" projectFile="D:\Users\Tobias\Source\Repos\PDFiumSharp\Documentation\Documentation.shfbproj" started="29.03.2017 17:25:06">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -43,16 +43,16 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0587
+    Last step completed in 00:00:00.0160
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.1093
+    Last step completed in 00:00:00.0140
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 29.03.2017 17:20:10.
+Build started 29.03.2017 17:25:08.
 Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
@@ -72,13 +72,13 @@ Done Building Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Workin
 
 Build succeeded.
 
-Time Elapsed 00:00:01.38
-    Last step completed in 00:00:01.7898
+Time Elapsed 00:00:01.73
+    Last step completed in 00:00:02.1322
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - TransformManifest.proj]
-Build started 29.03.2017 17:20:11.
+Build started 29.03.2017 17:25:10.
 Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2017.1.28.0)
@@ -94,6 +94,23 @@ TransformManifest:
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name M_PDFiumSharp_PdfDocument__ctor_1 generated for M:PDFiumSharp.PdfDocument.#ctor(System.Byte[],System.String)
+    Unique name M_PDFiumSharp_PdfDocument__ctor_2 generated for M:PDFiumSharp.PdfDocument.#ctor(System.IO.Stream,System.Int32,System.String)
+    Unique name M_PDFiumSharp_PdfDocument__ctor_3 generated for M:PDFiumSharp.PdfDocument.#ctor(System.IO.Stream,System.String)
+    Unique name M_PDFiumSharp_PdfDocument__ctor_4 generated for M:PDFiumSharp.PdfDocument.#ctor(System.String,System.String)
+    Unique name M_PDFiumSharp_PdfDocument_Save_1 generated for M:PDFiumSharp.PdfDocument.Save(System.String,PDFiumSharp.SaveFlags,System.Int32)
+    Unique name M_PDFiumSharp_PDFium_FPDF_ImportPages_1 generated for M:PDFiumSharp.PDFium.FPDF_ImportPages(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_DOCUMENT,System.String,System.Int32)
+    Unique name M_PDFiumSharp_PDFium_FPDF_LoadDocument_1 generated for M:PDFiumSharp.PDFium.FPDF_LoadDocument(System.IO.Stream,System.Int32,System.String)
+    Unique name M_PDFiumSharp_PDFium_FPDF_LoadDocument_2 generated for M:PDFiumSharp.PDFium.FPDF_LoadDocument(System.IO.Stream,System.String)
+    Unique name M_PDFiumSharp_PDFium_FPDF_LoadDocument_3 generated for M:PDFiumSharp.PDFium.FPDF_LoadDocument(System.String,System.String)
+    Unique name M_PDFiumSharp_PDFiumBitmap__ctor_1 generated for M:PDFiumSharp.PDFiumBitmap.#ctor(System.Int32,System.Int32,System.Boolean)
+    Unique name M_PDFiumSharp_PdfPage_Render_1 generated for M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)
+    Unique name M_PDFiumSharp_PdfPageCollection_Add_1 generated for M:PDFiumSharp.PdfPageCollection.Add(System.Double,System.Double)
+    Unique name M_PDFiumSharp_PdfPageCollection_Insert_1 generated for M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,System.Double,System.Double)
+    Unique name M_PDFiumSharp_RenderingExtensionsGdiPlus_Render_1 generated for M:PDFiumSharp.RenderingExtensionsGdiPlus.Render(PDFiumSharp.PdfPage,System.Drawing.Bitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)
+    Unique name M_PDFiumSharp_RenderingExtensionsWpf_Render_1 generated for M:PDFiumSharp.RenderingExtensionsWpf.Render(PDFiumSharp.PdfPage,System.Windows.Media.Imaging.WriteableBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)
+    Unique name M_PDFiumSharp_RenderingExtensionsXwt_Render_1 generated for M:PDFiumSharp.RenderingExtensionsXwt.Render(PDFiumSharp.PdfPage,Xwt.Drawing.BitmapImage,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)
+    Unique name M_PDFiumSharp_Types_FPDF_COLOR__ctor_1 generated for M:PDFiumSharp.Types.FPDF_COLOR.#ctor(System.Int32)
   XslTransform (v2017.1.28.0)
   Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
@@ -102,12 +119,12 @@ Done Building Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Workin
 
 Build succeeded.
 
-Time Elapsed 00:00:00.54
-    Last step completed in 00:00:00.6676
+Time Elapsed 00:00:00.67
+    Last step completed in 00:00:00.8180
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0301
+    Last step completed in 00:00:00.0331
 </buildStep>
 <buildStep step="CopyConceptualContent">
 Copying conceptual content...
@@ -122,19 +139,19 @@ Generating conceptual topic files
     D:\Users\Tobias\Source\Repos\PDFiumSharp\Documentation\Content\VersionHistory\VersionHistory.aml -&gt; D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\ddueXml\22f0402f-2098-4a85-adca-df6d654e554f.xml
     Parsing topic file &#39;D:\Users\Tobias\Source\Repos\PDFiumSharp\Documentation\Content\VersionHistory\v1.0.0.0.aml&#39;
     D:\Users\Tobias\Source\Repos\PDFiumSharp\Documentation\Content\VersionHistory\v1.0.0.0.aml -&gt; D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\ddueXml\069aab85-5363-4ab1-954e-55f3953a5e98.xml
-    Last step completed in 00:00:00.0341
+    Last step completed in 00:00:00.0376
 </buildStep>
 <buildStep step="CreateConceptualTopicConfigs">
 Creating conceptual topic configuration files...
     Companion files
     _ContentMetadata_.xml
     Merging topic IDs into manifest.xml
-    Last step completed in 00:00:00.0331
+    Last step completed in 00:00:00.0326
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 D:\Users\Tobias\Source\Repos\PDFiumSharp\Documentation\icons\Help.png -&gt; D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\Output\Markdown\icons\Help.png
-    Last step completed in 00:00:00.0060
+    Last step completed in 00:00:00.0050
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
@@ -143,7 +160,7 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 29.03.2017 17:20:12.
+Build started 29.03.2017 17:25:10.
 Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2017.1.28.0)
@@ -156,12 +173,12 @@ Build succeeded.
 
 Time Elapsed 00:00:00.11
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.2484
+    Last step completed in 00:00:00.2543
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.3879
+    Last step completed in 00:00:00.1789
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -174,7 +191,7 @@ D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\sandcastle.config
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin\MSBuild.exe - BuildTopics.proj]
-Build started 29.03.2017 17:20:12.
+Build started 29.03.2017 17:25:11.
 Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
 BuildTopics:
   BuildAssembler (v2017.1.28.0)
@@ -523,7 +540,6 @@ BuildAssembler : warning : ShowMissingComponent: [G:PDFiumSharp] Missing &lt;sum
   337 warning(s)
   CopyFromIndexComponent: &quot;metadata&quot; in-memory cache entries used: 1 of 15.
   ResolveArtLinksComponent: Copying media files...
-  ResolveReferenceLinksComponent: 5 entries added to the MSDN content ID cache.  New cache size: 42 entries
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 7 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
   SaveComponent: Waiting for the document writer task to finish (99 Markdown API file(s) remaining)...
@@ -531,12 +547,12 @@ Done Building Project &quot;D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Workin
 
 Build succeeded.
 
-Time Elapsed 00:00:15.07
-    Last step completed in 00:00:15.2184
+Time Elapsed 00:00:11.46
+    Last step completed in 00:00:11.6002
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0155
+    Last step completed in 00:00:00.0169
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -581,7 +597,7 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; D:\Users\Tobias\Source\Repos\PDFiumSharp.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.2666
+    Last step completed in 00:00:00.2216
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -589,7 +605,7 @@ Executing informational Generate Table of Contents build step for plug-ins (not 
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
@@ -597,15 +613,15 @@ Generating markdown content...
   Finished generating 310 topics
   Copying content to output folder...
   Finished copying 355 files
-    Last step completed in 00:00:02.6735
+    Last step completed in 00:00:02.7542
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.2086
+    Last step completed in 00:00:00.2001
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 29.03.2017 17:20:31.  Total time: 00:00:23.0357
+Build completed successfully at 29.03.2017 17:25:26.  Total time: 00:00:19.3654
 
 </buildStep>
 </shfbBuild>
