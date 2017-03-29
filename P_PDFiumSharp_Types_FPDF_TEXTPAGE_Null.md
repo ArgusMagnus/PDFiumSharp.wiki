@@ -1,7 +1,7 @@
 # FPDF_TEXTPAGE.Null Property 
  
 
-\[Missing <summary> documentation for "P:PDFiumSharp.Types.FPDF_TEXTPAGE.Null"\]
+Gets a handle representing `null`.
 
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 

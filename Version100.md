@@ -1,10 +1,10 @@
-# Version 1.0.0.0
+# Version 1.0.0
 
 Version 1.0.0 was released on 2017-03-29.
 
 
 
-## Changes in This Release
+## Changes in this Release
 &nbsp;<ul><li>
 Initial release.</li></ul>
 
@@ -12,4 +12,4 @@ Initial release.</li></ul>
 
 
 #### Other Resources
-<a href="22f0402f-2098-4a85-adca-df6d654e554f">Version History</a><br />
+<a href="VersionHistory">Version History</a><br />

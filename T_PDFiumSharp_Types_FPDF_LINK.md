@@ -1,7 +1,7 @@
 # FPDF_LINK Structure
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.FPDF_LINK"\]
+Handle to a FPDF_LINK
 
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
@@ -16,7 +16,9 @@ The FPDF_LINK type exposes the following members.
 
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PDFiumSharp_Types_FPDF_LINK_IsNull">IsNull</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_PDFiumSharp_Types_FPDF_LINK_Null">Null</a></td><td /></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_PDFiumSharp_Types_FPDF_LINK_IsNull">IsNull</a></td><td>
+Gets a value indicating whether the handle is `null`.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_PDFiumSharp_Types_FPDF_LINK_Null">Null</a></td><td>
+Gets a handle representing `null`.</td></tr></table>&nbsp;
 <a href="#fpdf_link-structure">Back to Top</a>
 
 ## Methods

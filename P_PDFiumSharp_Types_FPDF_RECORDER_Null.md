@@ -1,7 +1,7 @@
 # FPDF_RECORDER.Null Property 
  
 
-\[Missing <summary> documentation for "P:PDFiumSharp.Types.FPDF_RECORDER.Null"\]
+Gets a handle representing `null`.
 
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
