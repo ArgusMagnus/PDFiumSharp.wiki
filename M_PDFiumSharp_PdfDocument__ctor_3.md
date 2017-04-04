@@ -1,7 +1,7 @@
-# PdfDocument Constructor (Stream, String)
+# PdfDocument Constructor (String, String)
  
 
-Loads a <a href="T_PDFiumSharp_PdfDocument">PdfDocument</a> from a *stream*. <a href="M_PDFiumSharp_PdfDocument_Close">Close()</a> must be called in order to free unmanaged resources.
+Loads a <a href="T_PDFiumSharp_PdfDocument">PdfDocument</a> from the file system. <a href="M_PDFiumSharp_PdfDocument_Close">Close()</a> must be called in order to free unmanaged resources.
 
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
@@ -10,14 +10,14 @@ Loads a <a href="T_PDFiumSharp_PdfDocument">PdfDocument</a> from a *stream*. <a 
 **C#**<br />
 ``` C#
 public PdfDocument(
-	Stream stream,
+	string fileName,
 	string password = null
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>stream</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/8f86tw9e" target="_blank">System.IO.Stream</a><br />\[Missing <param name="stream"/> documentation for "M:PDFiumSharp.PdfDocument.#ctor(System.IO.Stream,System.String)"\]</dd><dt>password (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="password"/> documentation for "M:PDFiumSharp.PdfDocument.#ctor(System.IO.Stream,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>fileName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Filepath of the PDF file to load.</dd><dt>password (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="password"/> documentation for "M:PDFiumSharp.PdfDocument.#ctor(System.String,System.String)"\]</dd></dl>
 
 ## See Also
 

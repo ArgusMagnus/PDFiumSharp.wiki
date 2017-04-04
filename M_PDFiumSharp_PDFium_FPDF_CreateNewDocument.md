@@ -20,4 +20,4 @@ Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">FPDF_DOCUMENT</a><br />Returns
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />PdfDocument.#ctor(FPDF_DOCUMENT)<br />

@@ -31,4 +31,4 @@ public static void FPDF_DeviceToPage(
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />[!:PdfPage.DeviceToPage((int left, int top, int width, int height), int, int, PageOrientations)]<br />

@@ -28,4 +28,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="P_PDFiumSharp_PdfPage_Size">PdfPage.Size</a><br />

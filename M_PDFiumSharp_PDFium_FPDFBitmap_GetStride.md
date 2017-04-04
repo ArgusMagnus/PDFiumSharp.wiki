@@ -28,4 +28,4 @@ The stride may be more than width * number of bytes per pixel.
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="P_PDFiumSharp_PDFiumBitmap_Stride">PDFiumBitmap.Stride</a><br />

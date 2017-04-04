@@ -9,7 +9,7 @@ Handle to a FPDF_LINK
 
 **C#**<br />
 ``` C#
-public struct FPDF_LINK
+public struct FPDF_LINK : IHandle<FPDF_LINK>
 ```
 
 The FPDF_LINK type exposes the following members.

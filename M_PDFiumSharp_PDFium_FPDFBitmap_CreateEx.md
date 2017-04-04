@@ -32,4 +32,4 @@ Similar to <a href="M_PDFiumSharp_PDFium_FPDFBitmap_Create">FPDFBitmap_Create(In
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="M_PDFiumSharp_PDFiumBitmap__ctor">PDFiumBitmap.PDFiumBitmap(Int32, Int32, BitmapFormats, IntPtr, Int32)</a><br />

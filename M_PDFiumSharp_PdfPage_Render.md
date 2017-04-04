@@ -10,15 +10,15 @@ Renders the page to a <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumBitmap</a>
 **C#**<br />
 ``` C#
 public void Render(
-	PDFiumBitmap bitmap,
-	PageOrientations rotation = PageOrientations.Normal,
+	PDFiumBitmap renderTarget,
+	PageOrientations orientation = PageOrientations.Normal,
 	RenderingFlags flags = RenderingFlags.None
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>bitmap</dt><dd>Type: <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumSharp.PDFiumBitmap</a><br />\[Missing <param name="bitmap"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>rotation (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_PageOrientations">PDFiumSharp.PageOrientations</a><br />\[Missing <param name="rotation"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>flags (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_RenderingFlags">PDFiumSharp.RenderingFlags</a><br />\[Missing <param name="flags"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd></dl>
+&nbsp;<dl><dt>renderTarget</dt><dd>Type: <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumSharp.PDFiumBitmap</a><br />The bitmap to which the page is to be rendered.</dd><dt>orientation (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_PageOrientations">PDFiumSharp.PageOrientations</a><br />The orientation at which the page is to be rendered.</dd><dt>flags (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_RenderingFlags">PDFiumSharp.RenderingFlags</a><br />The flags specifying how the page is to be rendered.</dd></dl>
 
 ## See Also
 

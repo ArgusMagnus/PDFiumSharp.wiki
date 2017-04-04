@@ -10,16 +10,16 @@
 **C#**<br />
 ``` C#
 public void Render(
-	PDFiumBitmap bitmap,
+	PDFiumBitmap renderTarget,
 	ValueTuple<int, int, int, int> rectDest,
-	PageOrientations rotation = PageOrientations.Normal,
+	PageOrientations orientation = PageOrientations.Normal,
 	RenderingFlags flags = RenderingFlags.None
 )
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>bitmap</dt><dd>Type: <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumSharp.PDFiumBitmap</a><br />\[Missing <param name="bitmap"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>rectDest</dt><dd>Type: ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />\[Missing <param name="rectDest"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>rotation (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_PageOrientations">PDFiumSharp.PageOrientations</a><br />\[Missing <param name="rotation"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>flags (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_RenderingFlags">PDFiumSharp.RenderingFlags</a><br />\[Missing <param name="flags"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd></dl>
+&nbsp;<dl><dt>renderTarget</dt><dd>Type: <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumSharp.PDFiumBitmap</a><br />\[Missing <param name="renderTarget"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>rectDest</dt><dd>Type: ValueTuple(<a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>, <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>)<br />\[Missing <param name="rectDest"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>orientation (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_PageOrientations">PDFiumSharp.PageOrientations</a><br />\[Missing <param name="orientation"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd><dt>flags (Optional)</dt><dd>Type: <a href="T_PDFiumSharp_RenderingFlags">PDFiumSharp.RenderingFlags</a><br />\[Missing <param name="flags"/> documentation for "M:PDFiumSharp.PdfPage.Render(PDFiumSharp.PDFiumBitmap,System.ValueTuple{System.Int32,System.Int32,System.Int32,System.Int32},PDFiumSharp.PageOrientations,PDFiumSharp.RenderingFlags)"\]</dd></dl>
 
 ## See Also
 

@@ -9,7 +9,7 @@ Handle to a FPDF_DEST
 
 **C#**<br />
 ``` C#
-public struct FPDF_DEST
+public struct FPDF_DEST : IHandle<FPDF_DEST>
 ```
 
 The FPDF_DEST type exposes the following members.

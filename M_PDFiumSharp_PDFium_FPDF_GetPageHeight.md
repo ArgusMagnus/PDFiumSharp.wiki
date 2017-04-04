@@ -25,4 +25,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="P_PDFiumSharp_PdfPage_Height">PdfPage.Height</a><br />

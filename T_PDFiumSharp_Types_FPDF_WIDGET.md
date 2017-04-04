@@ -9,7 +9,7 @@ Handle to a FPDF_WIDGET
 
 **C#**<br />
 ``` C#
-public struct FPDF_WIDGET
+public struct FPDF_WIDGET : IHandle<FPDF_WIDGET>
 ```
 
 The FPDF_WIDGET type exposes the following members.

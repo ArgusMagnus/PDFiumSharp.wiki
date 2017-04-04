@@ -26,4 +26,4 @@ Type: <a href="T_PDFiumSharp_Types_FPDF_DEST">FPDF_DEST</a><br />The handle to t
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />[!:PdfDestinationCollection[string]]<br /><a href="P_PDFiumSharp_PdfDocument_Destinations">PdfDocument.Destinations</a><br />

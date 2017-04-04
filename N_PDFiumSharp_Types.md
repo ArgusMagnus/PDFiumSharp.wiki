@@ -5,7 +5,7 @@
 
 
 ## Classes
-&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_ERR_Extension">FPDF_ERR_Extension</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_FILEREAD">FPDF_FILEREAD</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_FILEWRITE">FPDF_FILEWRITE</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FS_RECTF">FS_RECTF</a></td><td /></tr></table>
+&nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_ERR_Extension">FPDF_ERR_Extension</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_FILEREAD">FPDF_FILEREAD</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_FILEWRITE">FPDF_FILEWRITE</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_IFSDK_PAUSE">IFSDK_PAUSE</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_NativeWrapper_1">NativeWrapper(T)</a></td><td /></tr></table>
 
 ## Structures
 &nbsp;<table><tr><th></th><th>Structure</th><th>Description</th></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FPDF_ACTION">FPDF_ACTION</a></td><td>
@@ -27,7 +27,10 @@ Handle to a FPDF_STRINGHANDLE</td></tr><tr><td>![Public structure](media/pubstru
 Handle to a FPDF_STRUCTELEMENT</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FPDF_STRUCTTREE">FPDF_STRUCTTREE</a></td><td>
 Handle to a FPDF_STRUCTTREE</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FPDF_TEXTPAGE">FPDF_TEXTPAGE</a></td><td>
 Handle to a FPDF_TEXTPAGE</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FPDF_WIDGET">FPDF_WIDGET</a></td><td>
-Handle to a FPDF_WIDGET</td></tr></table>
+Handle to a FPDF_WIDGET</td></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX</a></td><td /></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FS_QUADPOINTSF">FS_QUADPOINTSF</a></td><td /></tr><tr><td>![Public structure](media/pubstructure.gif "Public structure")</td><td><a href="T_PDFiumSharp_Types_FS_RECTF">FS_RECTF</a></td><td /></tr></table>
+
+## Interfaces
+&nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="T_PDFiumSharp_Types_IHandle_1">IHandle(T)</a></td><td /></tr></table>
 
 ## Delegates
 &nbsp;<table><tr><th></th><th>Delegate</th><th>Description</th></tr><tr><td>![Public delegate](media/pubdelegate.gif "Public delegate")</td><td><a href="T_PDFiumSharp_Types_FileReadBlockHandler">FileReadBlockHandler</a></td><td /></tr><tr><td>![Public delegate](media/pubdelegate.gif "Public delegate")</td><td><a href="T_PDFiumSharp_Types_FileWriteBlockHandler">FileWriteBlockHandler</a></td><td /></tr></table>

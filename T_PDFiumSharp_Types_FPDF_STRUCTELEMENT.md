@@ -9,7 +9,7 @@ Handle to a FPDF_STRUCTELEMENT
 
 **C#**<br />
 ``` C#
-public struct FPDF_STRUCTELEMENT
+public struct FPDF_STRUCTELEMENT : IHandle<FPDF_STRUCTELEMENT>
 ```
 
 The FPDF_STRUCTELEMENT type exposes the following members.

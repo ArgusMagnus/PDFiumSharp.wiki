@@ -29,4 +29,4 @@ The loaded page can be closed using FPDF_ClosePage.
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />[!:PdfPageCollection[int]]<br /><a href="P_PDFiumSharp_PdfDocument_Pages">PdfDocument.Pages</a><br />

@@ -12,4 +12,4 @@ The <a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX</a> type exposes the follo
 
 
 #### Reference
-<a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX Class</a><br /><a href="N_PDFiumSharp_Types">PDFiumSharp.Types Namespace</a><br />
+<a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX Structure</a><br /><a href="N_PDFiumSharp_Types">PDFiumSharp.Types Namespace</a><br />

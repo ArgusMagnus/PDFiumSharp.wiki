@@ -9,7 +9,7 @@ Handle to a FPDF_PAGE
 
 **C#**<br />
 ``` C#
-public struct FPDF_PAGE
+public struct FPDF_PAGE : IHandle<FPDF_PAGE>
 ```
 
 The FPDF_PAGE type exposes the following members.

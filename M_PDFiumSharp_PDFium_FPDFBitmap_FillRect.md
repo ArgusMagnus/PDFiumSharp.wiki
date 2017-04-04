@@ -30,4 +30,4 @@ This function sets the color and (optionally) alpha value in the specified regio
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="M_PDFiumSharp_PDFiumBitmap_FillRectangle">PDFiumBitmap.FillRectangle(Int32, Int32, Int32, Int32, FPDF_COLOR)</a><br /><a href="M_PDFiumSharp_PDFiumBitmap_Fill">PDFiumBitmap.Fill(FPDF_COLOR)</a><br />

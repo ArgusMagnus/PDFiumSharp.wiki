@@ -20,4 +20,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank
 
 
 #### Reference
-<a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX Class</a><br /><a href="N_PDFiumSharp_Types">PDFiumSharp.Types Namespace</a><br />
+<a href="T_PDFiumSharp_Types_FS_MATRIX">FS_MATRIX Structure</a><br /><a href="N_PDFiumSharp_Types">PDFiumSharp.Types Namespace</a><br />

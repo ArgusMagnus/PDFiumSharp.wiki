@@ -9,7 +9,7 @@
 
 **C#**<br />
 ``` C#
-public static uint FPDF_GetDocPermissions(
+public static DocumentPermissions FPDF_GetDocPermissions(
 	FPDF_DOCUMENT document
 )
 ```
@@ -19,10 +19,10 @@ public static uint FPDF_GetDocPermissions(
 &nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDF_GetDocPermissions(PDFiumSharp.Types.FPDF_DOCUMENT)"\]</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">UInt32</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_GetDocPermissions(PDFiumSharp.Types.FPDF_DOCUMENT)"\]
+Type: <a href="T_PDFiumSharp_DocumentPermissions">DocumentPermissions</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_GetDocPermissions(PDFiumSharp.Types.FPDF_DOCUMENT)"\]
 
 ## See Also
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="P_PDFiumSharp_PdfDocument_Permissions">PdfDocument.Permissions</a><br />

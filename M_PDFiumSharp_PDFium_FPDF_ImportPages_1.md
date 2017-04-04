@@ -28,4 +28,4 @@ Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="Overload_PDFiumSharp_PDFium_FPDF_ImportPages">FPDF_ImportPages Overload</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="Overload_PDFiumSharp_PDFium_FPDF_ImportPages">FPDF_ImportPages Overload</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="M_PDFiumSharp_PdfPageCollection_Insert">PdfPageCollection.Insert(Int32, PdfDocument, Int32[])</a><br /><a href="M_PDFiumSharp_PdfPageCollection_Add">PdfPageCollection.Add(PdfDocument, Int32[])</a><br /><a href="P_PDFiumSharp_PdfDocument_Pages">PdfDocument.Pages</a><br />

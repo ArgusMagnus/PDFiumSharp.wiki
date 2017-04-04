@@ -9,7 +9,7 @@ Handle to a FPDF_CLIPPATH
 
 **C#**<br />
 ``` C#
-public struct FPDF_CLIPPATH
+public struct FPDF_CLIPPATH : IHandle<FPDF_CLIPPATH>
 ```
 
 The FPDF_CLIPPATH type exposes the following members.

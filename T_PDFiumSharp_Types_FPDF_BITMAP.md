@@ -9,7 +9,7 @@ Handle to a FPDF_BITMAP
 
 **C#**<br />
 ``` C#
-public struct FPDF_BITMAP
+public struct FPDF_BITMAP : IHandle<FPDF_BITMAP>
 ```
 
 The FPDF_BITMAP type exposes the following members.

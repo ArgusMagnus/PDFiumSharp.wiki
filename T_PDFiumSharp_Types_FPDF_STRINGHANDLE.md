@@ -9,7 +9,7 @@ Handle to a FPDF_STRINGHANDLE
 
 **C#**<br />
 ``` C#
-public struct FPDF_STRINGHANDLE
+public struct FPDF_STRINGHANDLE : IHandle<FPDF_STRINGHANDLE>
 ```
 
 The FPDF_STRINGHANDLE type exposes the following members.

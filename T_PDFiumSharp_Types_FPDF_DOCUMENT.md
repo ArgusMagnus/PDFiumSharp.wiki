@@ -9,7 +9,7 @@ Handle to a FPDF_DOCUMENT
 
 **C#**<br />
 ``` C#
-public struct FPDF_DOCUMENT
+public struct FPDF_DOCUMENT : IHandle<FPDF_DOCUMENT>
 ```
 
 The FPDF_DOCUMENT type exposes the following members.

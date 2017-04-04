@@ -9,7 +9,7 @@ Handle to a FPDF_ACTION
 
 **C#**<br />
 ``` C#
-public struct FPDF_ACTION
+public struct FPDF_ACTION : IHandle<FPDF_ACTION>
 ```
 
 The FPDF_ACTION type exposes the following members.

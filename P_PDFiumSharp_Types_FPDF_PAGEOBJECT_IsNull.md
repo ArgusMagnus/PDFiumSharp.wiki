@@ -16,6 +16,9 @@ public bool IsNull { get; }
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
+#### Implements
+<a href="P_PDFiumSharp_Types_IHandle_1_IsNull">IHandle(T).IsNull</a><br />
+
 ## See Also
 
 

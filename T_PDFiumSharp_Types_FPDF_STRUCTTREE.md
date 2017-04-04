@@ -9,7 +9,7 @@ Handle to a FPDF_STRUCTTREE
 
 **C#**<br />
 ``` C#
-public struct FPDF_STRUCTTREE
+public struct FPDF_STRUCTTREE : IHandle<FPDF_STRUCTTREE>
 ```
 
 The FPDF_STRUCTTREE type exposes the following members.

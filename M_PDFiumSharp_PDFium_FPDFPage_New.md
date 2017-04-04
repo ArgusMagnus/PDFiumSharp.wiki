@@ -28,4 +28,4 @@ Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">FPDF_PAGE</a><br />\[Missing <retu
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="M_PDFiumSharp_PdfPageCollection_Add_1">PdfPageCollection.Add(Double, Double)</a><br /><a href="M_PDFiumSharp_PdfPageCollection_Insert_1">PdfPageCollection.Insert(Int32, Double, Double)</a><br /><a href="P_PDFiumSharp_PdfDocument_Pages">PdfDocument.Pages</a><br />

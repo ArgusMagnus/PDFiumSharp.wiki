@@ -30,4 +30,4 @@ The bitmap always uses 4 bytes per pixel. The first byte is always double word a
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="M_PDFiumSharp_PDFiumBitmap__ctor_1">PDFiumBitmap.PDFiumBitmap(Int32, Int32, Boolean)</a><br />

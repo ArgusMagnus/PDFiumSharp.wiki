@@ -25,4 +25,4 @@ Type: <a href="T_PDFiumSharp_DuplexTypes">DuplexTypes</a><br />The paper handlin
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="P_PDFiumSharp_PdfDocument_DuplexType">PdfDocument.DuplexType</a><br />

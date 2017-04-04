@@ -25,4 +25,4 @@ This function will not destroy any external buffers provided when the bitmap was
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />PDFiumBitmap.Dispose(FPDF_BITMAP)<br />

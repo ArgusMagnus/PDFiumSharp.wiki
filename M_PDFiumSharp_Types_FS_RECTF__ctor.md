@@ -25,4 +25,4 @@ public FS_RECTF(
 
 
 #### Reference
-<a href="T_PDFiumSharp_Types_FS_RECTF">FS_RECTF Class</a><br /><a href="N_PDFiumSharp_Types">PDFiumSharp.Types Namespace</a><br />
+<a href="T_PDFiumSharp_Types_FS_RECTF">FS_RECTF Structure</a><br /><a href="N_PDFiumSharp_Types">PDFiumSharp.Types Namespace</a><br />

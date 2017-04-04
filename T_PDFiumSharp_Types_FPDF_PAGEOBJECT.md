@@ -9,7 +9,7 @@ Handle to a FPDF_PAGEOBJECT
 
 **C#**<br />
 ``` C#
-public struct FPDF_PAGEOBJECT
+public struct FPDF_PAGEOBJECT : IHandle<FPDF_PAGEOBJECT>
 ```
 
 The FPDF_PAGEOBJECT type exposes the following members.

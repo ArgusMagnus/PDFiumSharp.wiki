@@ -29,4 +29,4 @@ If the document was created by <a href="M_PDFiumSharp_PDFium_FPDF_CreateNewDocum
 
 
 #### Reference
-<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br />
+<a href="T_PDFiumSharp_PDFium">PDFium Class</a><br /><a href="N_PDFiumSharp">PDFiumSharp Namespace</a><br /><a href="P_PDFiumSharp_PdfDocument_FileVersion">PdfDocument.FileVersion</a><br />

@@ -9,7 +9,7 @@ Handle to a FPDF_FONT
 
 **C#**<br />
 ``` C#
-public struct FPDF_FONT
+public struct FPDF_FONT : IHandle<FPDF_FONT>
 ```
 
 The FPDF_FONT type exposes the following members.

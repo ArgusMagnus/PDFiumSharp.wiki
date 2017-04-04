@@ -1,7 +1,7 @@
 # PDFiumBitmap Constructor (Int32, Int32, Boolean)
  
 
-Creates a new <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumBitmap</a>. Unmanaged memory is allocated which must be freed by calling <a href="M_PDFiumSharp_PDFiumBitmap_Dispose">Dispose()</a>.
+Creates a new <a href="T_PDFiumSharp_PDFiumBitmap">PDFiumBitmap</a>. Unmanaged memory is allocated which must be freed by calling Dispose(FPDF_BITMAP).
 
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 

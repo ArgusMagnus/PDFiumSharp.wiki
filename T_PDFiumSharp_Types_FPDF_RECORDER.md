@@ -9,7 +9,7 @@ Handle to a FPDF_RECORDER
 
 **C#**<br />
 ``` C#
-public struct FPDF_RECORDER
+public struct FPDF_RECORDER : IHandle<FPDF_RECORDER>
 ```
 
 The FPDF_RECORDER type exposes the following members.

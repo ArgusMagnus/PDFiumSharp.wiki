@@ -9,7 +9,7 @@ Handle to a FPDF_BOOKMARK
 
 **C#**<br />
 ``` C#
-public struct FPDF_BOOKMARK
+public struct FPDF_BOOKMARK : IHandle<FPDF_BOOKMARK>
 ```
 
 The FPDF_BOOKMARK type exposes the following members.
