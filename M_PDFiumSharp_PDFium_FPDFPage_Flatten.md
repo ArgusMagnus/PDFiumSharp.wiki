@@ -1,8 +1,6 @@
 # PDFium.FPDFPage_Flatten Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPage_Flatten(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.FlattenFlags)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,10 +15,10 @@ public static FlattenResults FPDFPage_Flatten(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_Flatten(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.FlattenFlags)"\]</dd><dt>nFlag</dt><dd>Type: <a href="T_PDFiumSharp_FlattenFlags">PDFiumSharp.FlattenFlags</a><br />\[Missing <param name="nFlag"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_Flatten(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.FlattenFlags)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br /></dd><dt>nFlag</dt><dd>Type: <a href="T_PDFiumSharp_FlattenFlags">PDFiumSharp.FlattenFlags</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_FlattenResults">FlattenResults</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFPage_Flatten(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.FlattenFlags)"\]
+Type: <a href="T_PDFiumSharp_FlattenResults">FlattenResults</a>
 
 ## See Also
 

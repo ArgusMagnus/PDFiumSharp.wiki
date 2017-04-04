@@ -1,12 +1,10 @@
 # RenderingExtensionsGdiPlus Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.RenderingExtensionsGdiPlus"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;PDFiumSharp.RenderingExtensionsGdiPlus<br />
-**Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp.GdiPlus (in PDFiumSharp.GdiPlus.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp.GdiPlus (in PDFiumSharp.GdiPlus.dll) Version: 0.1.0.0 (1.0.0.0)
 
 ## Syntax
 

@@ -16,7 +16,7 @@ protected virtual void Dispose(
 
 
 #### Parameters
-&nbsp;<dl><dt>handle</dt><dd>Type: <a href="T_PDFiumSharp_Types_NativeWrapper_1">*T*</a><br />\[Missing <param name="handle"/> documentation for "M:PDFiumSharp.Types.NativeWrapper`1.Dispose(`0)"\]</dd></dl>
+&nbsp;<dl><dt>handle</dt><dd>Type: <a href="T_PDFiumSharp_Types_NativeWrapper_1">*T*</a><br /></dd></dl>
 
 ## See Also
 

@@ -1,8 +1,4 @@
 # PDFiumSharp.Types Namespace
- 
-
-\[Missing <summary> documentation for "N:PDFiumSharp.Types"\]
-
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_ERR_Extension">FPDF_ERR_Extension</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_FILEREAD">FPDF_FILEREAD</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_FPDF_FILEWRITE">FPDF_FILEWRITE</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_IFSDK_PAUSE">IFSDK_PAUSE</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_Types_NativeWrapper_1">NativeWrapper(T)</a></td><td /></tr></table>

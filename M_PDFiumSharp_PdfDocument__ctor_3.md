@@ -17,7 +17,7 @@ public PdfDocument(
 
 
 #### Parameters
-&nbsp;<dl><dt>fileName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Filepath of the PDF file to load.</dd><dt>password (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="password"/> documentation for "M:PDFiumSharp.PdfDocument.#ctor(System.String,System.String)"\]</dd></dl>
+&nbsp;<dl><dt>fileName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Filepath of the PDF file to load.</dd><dt>password (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br /></dd></dl>
 
 ## See Also
 

@@ -1,8 +1,6 @@
 # PDFium.FPDFBookmark_GetFirstChild Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetFirstChild(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_BOOKMARK)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,10 +15,10 @@ public static FPDF_BOOKMARK FPDFBookmark_GetFirstChild(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetFirstChild(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_BOOKMARK)"\]</dd><dt>bookmark</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_BOOKMARK">PDFiumSharp.Types.FPDF_BOOKMARK</a><br />\[Missing <param name="bookmark"/> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetFirstChild(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_BOOKMARK)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd><dt>bookmark</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_BOOKMARK">PDFiumSharp.Types.FPDF_BOOKMARK</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_BOOKMARK">FPDF_BOOKMARK</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetFirstChild(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_BOOKMARK)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_BOOKMARK">FPDF_BOOKMARK</a>
 
 ## See Also
 

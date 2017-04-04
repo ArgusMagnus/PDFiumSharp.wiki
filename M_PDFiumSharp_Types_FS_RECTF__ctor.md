@@ -19,7 +19,7 @@ public FS_RECTF(
 
 
 #### Parameters
-&nbsp;<dl><dt>left</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="left"/> documentation for "M:PDFiumSharp.Types.FS_RECTF.#ctor(System.Single,System.Single,System.Single,System.Single)"\]</dd><dt>top</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="top"/> documentation for "M:PDFiumSharp.Types.FS_RECTF.#ctor(System.Single,System.Single,System.Single,System.Single)"\]</dd><dt>right</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="right"/> documentation for "M:PDFiumSharp.Types.FS_RECTF.#ctor(System.Single,System.Single,System.Single,System.Single)"\]</dd><dt>bottom</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="bottom"/> documentation for "M:PDFiumSharp.Types.FS_RECTF.#ctor(System.Single,System.Single,System.Single,System.Single)"\]</dd></dl>
+&nbsp;<dl><dt>left</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd><dt>top</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd><dt>right</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd><dt>bottom</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd></dl>
 
 ## See Also
 

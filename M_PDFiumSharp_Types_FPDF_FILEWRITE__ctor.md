@@ -16,7 +16,7 @@ public FPDF_FILEWRITE(
 
 
 #### Parameters
-&nbsp;<dl><dt>writeBlock</dt><dd>Type: <a href="T_PDFiumSharp_Types_FileWriteBlockHandler">PDFiumSharp.Types.FileWriteBlockHandler</a><br />\[Missing <param name="writeBlock"/> documentation for "M:PDFiumSharp.Types.FPDF_FILEWRITE.#ctor(PDFiumSharp.Types.FileWriteBlockHandler)"\]</dd></dl>
+&nbsp;<dl><dt>writeBlock</dt><dd>Type: <a href="T_PDFiumSharp_Types_FileWriteBlockHandler">PDFiumSharp.Types.FileWriteBlockHandler</a><br /></dd></dl>
 
 ## See Also
 

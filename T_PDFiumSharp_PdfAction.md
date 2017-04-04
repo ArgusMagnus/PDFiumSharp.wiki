@@ -1,8 +1,6 @@
 # PdfAction Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.PdfAction"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_PDFiumSharp_Types_NativeWrapper_1">PDFiumSharp.Types.NativeWrapper</a>(<a href="T_PDFiumSharp_Types_FPDF_ACTION">FPDF_ACTION</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;PDFiumSharp.PdfAction<br />

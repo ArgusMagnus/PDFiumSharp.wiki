@@ -1,8 +1,6 @@
 # PDFium.FPDFText_FindClose Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFText_FindClose(PDFiumSharp.Types.FPDF_SCHHANDLE)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,7 +14,7 @@ public static void FPDFText_FindClose(
 
 
 #### Parameters
-&nbsp;<dl><dt>handle</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_SCHHANDLE">PDFiumSharp.Types.FPDF_SCHHANDLE</a><br />\[Missing <param name="handle"/> documentation for "M:PDFiumSharp.PDFium.FPDFText_FindClose(PDFiumSharp.Types.FPDF_SCHHANDLE)"\]</dd></dl>
+&nbsp;<dl><dt>handle</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_SCHHANDLE">PDFiumSharp.Types.FPDF_SCHHANDLE</a><br /></dd></dl>
 
 ## See Also
 

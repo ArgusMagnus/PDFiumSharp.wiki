@@ -1,8 +1,6 @@
 # PinnedGCHandle.Pin Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PinnedGCHandle.Pin(System.Object)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static PinnedGCHandle Pin(
 
 
 #### Parameters
-&nbsp;<dl><dt>obj</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />\[Missing <param name="obj"/> documentation for "M:PDFiumSharp.PinnedGCHandle.Pin(System.Object)"\]</dd></dl>
+&nbsp;<dl><dt>obj</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_PinnedGCHandle">PinnedGCHandle</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PinnedGCHandle.Pin(System.Object)"\]
+Type: <a href="T_PDFiumSharp_PinnedGCHandle">PinnedGCHandle</a>
 
 ## See Also
 

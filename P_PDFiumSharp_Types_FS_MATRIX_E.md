@@ -1,8 +1,6 @@
 # FS_MATRIX.E Property 
  
 
-\[Missing <summary> documentation for "P:PDFiumSharp.Types.FS_MATRIX.E"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax

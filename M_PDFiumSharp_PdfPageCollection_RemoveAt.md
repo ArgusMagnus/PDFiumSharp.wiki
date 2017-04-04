@@ -16,7 +16,7 @@ public void RemoveAt(
 
 
 #### Parameters
-&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="index"/> documentation for "M:PDFiumSharp.PdfPageCollection.RemoveAt(System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd></dl>
 
 ## See Also
 

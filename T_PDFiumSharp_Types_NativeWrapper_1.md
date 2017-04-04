@@ -1,8 +1,6 @@
 # NativeWrapper(*T*) Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.NativeWrapper`1"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;PDFiumSharp.Types.NativeWrapper(T)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#inheritance-hierarchy" />
@@ -19,7 +17,7 @@ where T : struct, new(), IHandle<T>
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:PDFiumSharp.Types.NativeWrapper`1"\]</dd></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
 The NativeWrapper(T) type exposes the following members.
 
 

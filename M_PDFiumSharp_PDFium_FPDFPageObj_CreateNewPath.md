@@ -1,8 +1,6 @@
 # PDFium.FPDFPageObj_CreateNewPath Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_CreateNewPath(System.Single,System.Single)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,10 +15,10 @@ public static FPDF_PAGEOBJECT FPDFPageObj_CreateNewPath(
 
 
 #### Parameters
-&nbsp;<dl><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="x"/> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_CreateNewPath(System.Single,System.Single)"\]</dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="y"/> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_CreateNewPath(System.Single,System.Single)"\]</dd></dl>
+&nbsp;<dl><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_PAGEOBJECT">FPDF_PAGEOBJECT</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_CreateNewPath(System.Single,System.Single)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_PAGEOBJECT">FPDF_PAGEOBJECT</a>
 
 ## See Also
 

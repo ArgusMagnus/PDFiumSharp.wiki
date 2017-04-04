@@ -18,10 +18,10 @@ public PdfPage Insert(
 
 
 #### Parameters
-&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="index"/> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,System.Double,System.Double)"\]</dd><dt>width</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="width"/> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,System.Double,System.Double)"\]</dd><dt>height</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="height"/> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,System.Double,System.Double)"\]</dd></dl>
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd><dt>width</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br /></dd><dt>height</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_PdfPage">PdfPage</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,System.Double,System.Double)"\]
+Type: <a href="T_PDFiumSharp_PdfPage">PdfPage</a>
 
 ## See Also
 

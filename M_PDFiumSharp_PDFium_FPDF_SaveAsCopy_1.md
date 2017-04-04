@@ -19,10 +19,10 @@ public static bool FPDF_SaveAsCopy(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveAsCopy(PDFiumSharp.Types.FPDF_DOCUMENT,System.IO.Stream,PDFiumSharp.SaveFlags,System.Int32)"\]</dd><dt>stream</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/8f86tw9e" target="_blank">System.IO.Stream</a><br />\[Missing <param name="stream"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveAsCopy(PDFiumSharp.Types.FPDF_DOCUMENT,System.IO.Stream,PDFiumSharp.SaveFlags,System.Int32)"\]</dd><dt>flags</dt><dd>Type: <a href="T_PDFiumSharp_SaveFlags">PDFiumSharp.SaveFlags</a><br />\[Missing <param name="flags"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveAsCopy(PDFiumSharp.Types.FPDF_DOCUMENT,System.IO.Stream,PDFiumSharp.SaveFlags,System.Int32)"\]</dd><dt>version (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The new PDF file version of the saved file. 14 for 1.4, 15 for 1.5, etc. Values smaller than 10 are ignored.</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd><dt>stream</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/8f86tw9e" target="_blank">System.IO.Stream</a><br /></dd><dt>flags</dt><dd>Type: <a href="T_PDFiumSharp_SaveFlags">PDFiumSharp.SaveFlags</a><br /></dd><dt>version (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The new PDF file version of the saved file. 14 for 1.4, 15 for 1.5, etc. Values smaller than 10 are ignored.</dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveAsCopy(PDFiumSharp.Types.FPDF_DOCUMENT,System.IO.Stream,PDFiumSharp.SaveFlags,System.Int32)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
 ## See Also
 

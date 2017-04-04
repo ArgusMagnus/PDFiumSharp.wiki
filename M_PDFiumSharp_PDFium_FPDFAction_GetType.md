@@ -1,8 +1,6 @@
 # PDFium.FPDFAction_GetType Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetType(PDFiumSharp.Types.FPDF_ACTION)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static ActionTypes FPDFAction_GetType(
 
 
 #### Parameters
-&nbsp;<dl><dt>action</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_ACTION">PDFiumSharp.Types.FPDF_ACTION</a><br />\[Missing <param name="action"/> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetType(PDFiumSharp.Types.FPDF_ACTION)"\]</dd></dl>
+&nbsp;<dl><dt>action</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_ACTION">PDFiumSharp.Types.FPDF_ACTION</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_ActionTypes">ActionTypes</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetType(PDFiumSharp.Types.FPDF_ACTION)"\]
+Type: <a href="T_PDFiumSharp_ActionTypes">ActionTypes</a>
 
 ## See Also
 

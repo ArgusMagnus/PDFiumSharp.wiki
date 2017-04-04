@@ -17,7 +17,7 @@ public FPDF_FILEREAD(
 
 
 #### Parameters
-&nbsp;<dl><dt>fileLength</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="fileLength"/> documentation for "M:PDFiumSharp.Types.FPDF_FILEREAD.#ctor(System.Int32,PDFiumSharp.Types.FileReadBlockHandler)"\]</dd><dt>readBlock</dt><dd>Type: <a href="T_PDFiumSharp_Types_FileReadBlockHandler">PDFiumSharp.Types.FileReadBlockHandler</a><br />\[Missing <param name="readBlock"/> documentation for "M:PDFiumSharp.Types.FPDF_FILEREAD.#ctor(System.Int32,PDFiumSharp.Types.FileReadBlockHandler)"\]</dd></dl>
+&nbsp;<dl><dt>fileLength</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd><dt>readBlock</dt><dd>Type: <a href="T_PDFiumSharp_Types_FileReadBlockHandler">PDFiumSharp.Types.FileReadBlockHandler</a><br /></dd></dl>
 
 ## See Also
 

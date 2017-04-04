@@ -1,8 +1,6 @@
 # PDFium.FPDF_RenderPage_Continue Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDF_RenderPage_Continue(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.IFSDK_PAUSE)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,10 +15,10 @@ public static RenderingStatus FPDF_RenderPage_Continue(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PDFium.FPDF_RenderPage_Continue(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.IFSDK_PAUSE)"\]</dd><dt>pause</dt><dd>Type: <a href="T_PDFiumSharp_Types_IFSDK_PAUSE">PDFiumSharp.Types.IFSDK_PAUSE</a><br />\[Missing <param name="pause"/> documentation for "M:PDFiumSharp.PDFium.FPDF_RenderPage_Continue(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.IFSDK_PAUSE)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br /></dd><dt>pause</dt><dd>Type: <a href="T_PDFiumSharp_Types_IFSDK_PAUSE">PDFiumSharp.Types.IFSDK_PAUSE</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_RenderingStatus">RenderingStatus</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_RenderPage_Continue(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.IFSDK_PAUSE)"\]
+Type: <a href="T_PDFiumSharp_RenderingStatus">RenderingStatus</a>
 
 ## See Also
 

@@ -1,12 +1,10 @@
 # RenderingExtensionsXwt Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.RenderingExtensionsXwt"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;PDFiumSharp.RenderingExtensionsXwt<br />
-**Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp.Xwt (in PDFiumSharp.Xwt.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp.Xwt (in PDFiumSharp.Xwt.dll) Version: 0.1.0.0 (1.0.0.0)
 
 ## Syntax
 

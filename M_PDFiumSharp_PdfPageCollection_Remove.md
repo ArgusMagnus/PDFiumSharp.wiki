@@ -16,7 +16,7 @@ public void Remove(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_PdfPage">PDFiumSharp.PdfPage</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PdfPageCollection.Remove(PDFiumSharp.PdfPage)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_PdfPage">PDFiumSharp.PdfPage</a><br /></dd></dl>
 
 ## See Also
 

@@ -1,8 +1,6 @@
 # PDFium.FPDF_RenderPage_Close Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDF_RenderPage_Close(PDFiumSharp.Types.FPDF_PAGE)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,7 +14,7 @@ public static void FPDF_RenderPage_Close(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PDFium.FPDF_RenderPage_Close(PDFiumSharp.Types.FPDF_PAGE)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br /></dd></dl>
 
 ## See Also
 

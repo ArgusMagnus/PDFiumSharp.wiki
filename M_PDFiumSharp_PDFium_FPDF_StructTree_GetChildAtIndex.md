@@ -1,8 +1,6 @@
 # PDFium.FPDF_StructTree_GetChildAtIndex Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDF_StructTree_GetChildAtIndex(PDFiumSharp.Types.FPDF_STRUCTTREE,System.Int32)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,10 +15,10 @@ public static FPDF_STRUCTELEMENT FPDF_StructTree_GetChildAtIndex(
 
 
 #### Parameters
-&nbsp;<dl><dt>struct_tree</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_STRUCTTREE">PDFiumSharp.Types.FPDF_STRUCTTREE</a><br />\[Missing <param name="struct_tree"/> documentation for "M:PDFiumSharp.PDFium.FPDF_StructTree_GetChildAtIndex(PDFiumSharp.Types.FPDF_STRUCTTREE,System.Int32)"\]</dd><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="index"/> documentation for "M:PDFiumSharp.PDFium.FPDF_StructTree_GetChildAtIndex(PDFiumSharp.Types.FPDF_STRUCTTREE,System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>struct_tree</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_STRUCTTREE">PDFiumSharp.Types.FPDF_STRUCTTREE</a><br /></dd><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_STRUCTELEMENT">FPDF_STRUCTELEMENT</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_StructTree_GetChildAtIndex(PDFiumSharp.Types.FPDF_STRUCTTREE,System.Int32)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_STRUCTELEMENT">FPDF_STRUCTELEMENT</a>
 
 ## See Also
 

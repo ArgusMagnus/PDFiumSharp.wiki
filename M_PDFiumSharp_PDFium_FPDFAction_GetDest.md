@@ -1,8 +1,6 @@
 # PDFium.FPDFAction_GetDest Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetDest(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_ACTION)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,10 +15,10 @@ public static FPDF_DEST FPDFAction_GetDest(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetDest(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_ACTION)"\]</dd><dt>action</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_ACTION">PDFiumSharp.Types.FPDF_ACTION</a><br />\[Missing <param name="action"/> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetDest(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_ACTION)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd><dt>action</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_ACTION">PDFiumSharp.Types.FPDF_ACTION</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_DEST">FPDF_DEST</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFAction_GetDest(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_ACTION)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_DEST">FPDF_DEST</a>
 
 ## See Also
 

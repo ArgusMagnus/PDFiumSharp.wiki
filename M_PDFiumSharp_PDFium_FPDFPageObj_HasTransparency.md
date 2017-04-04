@@ -1,8 +1,6 @@
 # PDFium.FPDFPageObj_HasTransparency Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_HasTransparency(PDFiumSharp.Types.FPDF_PAGEOBJECT)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static bool FPDFPageObj_HasTransparency(
 
 
 #### Parameters
-&nbsp;<dl><dt>pageObject</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGEOBJECT">PDFiumSharp.Types.FPDF_PAGEOBJECT</a><br />\[Missing <param name="pageObject"/> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_HasTransparency(PDFiumSharp.Types.FPDF_PAGEOBJECT)"\]</dd></dl>
+&nbsp;<dl><dt>pageObject</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGEOBJECT">PDFiumSharp.Types.FPDF_PAGEOBJECT</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_HasTransparency(PDFiumSharp.Types.FPDF_PAGEOBJECT)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
 ## See Also
 

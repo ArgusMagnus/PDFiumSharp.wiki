@@ -1,8 +1,6 @@
 # PDFium.FPDFPage_CountObject Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPage_CountObject(PDFiumSharp.Types.FPDF_PAGE)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static int FPDFPage_CountObject(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_CountObject(PDFiumSharp.Types.FPDF_PAGE)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFPage_CountObject(PDFiumSharp.Types.FPDF_PAGE)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a>
 
 ## See Also
 

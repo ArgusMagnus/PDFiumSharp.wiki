@@ -16,7 +16,7 @@ public FPDF_COLOR(
 
 
 #### Parameters
-&nbsp;<dl><dt>argb</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="argb"/> documentation for "M:PDFiumSharp.Types.FPDF_COLOR.#ctor(System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>argb</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd></dl>
 
 ## See Also
 

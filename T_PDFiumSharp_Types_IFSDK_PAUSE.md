@@ -1,8 +1,6 @@
 # IFSDK_PAUSE Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.IFSDK_PAUSE"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;PDFiumSharp.Types.IFSDK_PAUSE<br />

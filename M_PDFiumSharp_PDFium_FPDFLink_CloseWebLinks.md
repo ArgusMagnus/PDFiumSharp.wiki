@@ -1,8 +1,6 @@
 # PDFium.FPDFLink_CloseWebLinks Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFLink_CloseWebLinks(PDFiumSharp.Types.FPDF_PAGELINK)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,7 +14,7 @@ public static void FPDFLink_CloseWebLinks(
 
 
 #### Parameters
-&nbsp;<dl><dt>link_page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGELINK">PDFiumSharp.Types.FPDF_PAGELINK</a><br />\[Missing <param name="link_page"/> documentation for "M:PDFiumSharp.PDFium.FPDFLink_CloseWebLinks(PDFiumSharp.Types.FPDF_PAGELINK)"\]</dd></dl>
+&nbsp;<dl><dt>link_page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGELINK">PDFiumSharp.Types.FPDF_PAGELINK</a><br /></dd></dl>
 
 ## See Also
 

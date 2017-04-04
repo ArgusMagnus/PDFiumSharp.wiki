@@ -19,7 +19,7 @@ public FPDF_COLOR(
 
 
 #### Parameters
-&nbsp;<dl><dt>r</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br />\[Missing <param name="r"/> documentation for "M:PDFiumSharp.Types.FPDF_COLOR.#ctor(System.Byte,System.Byte,System.Byte,System.Byte)"\]</dd><dt>g</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br />\[Missing <param name="g"/> documentation for "M:PDFiumSharp.Types.FPDF_COLOR.#ctor(System.Byte,System.Byte,System.Byte,System.Byte)"\]</dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br />\[Missing <param name="b"/> documentation for "M:PDFiumSharp.Types.FPDF_COLOR.#ctor(System.Byte,System.Byte,System.Byte,System.Byte)"\]</dd><dt>a (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br />\[Missing <param name="a"/> documentation for "M:PDFiumSharp.Types.FPDF_COLOR.#ctor(System.Byte,System.Byte,System.Byte,System.Byte)"\]</dd></dl>
+&nbsp;<dl><dt>r</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br /></dd><dt>g</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br /></dd><dt>b</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br /></dd><dt>a (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br /></dd></dl>
 
 ## See Also
 

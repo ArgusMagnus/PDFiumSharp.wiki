@@ -1,8 +1,6 @@
 # FPDF_COLOR Structure
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.FPDF_COLOR"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax

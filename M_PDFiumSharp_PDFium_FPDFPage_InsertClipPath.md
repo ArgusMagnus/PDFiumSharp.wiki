@@ -1,8 +1,6 @@
 # PDFium.FPDFPage_InsertClipPath Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPage_InsertClipPath(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.FPDF_CLIPPATH)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -17,7 +15,7 @@ public static void FPDFPage_InsertClipPath(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_InsertClipPath(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.FPDF_CLIPPATH)"\]</dd><dt>clipPath</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_CLIPPATH">PDFiumSharp.Types.FPDF_CLIPPATH</a><br />\[Missing <param name="clipPath"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_InsertClipPath(PDFiumSharp.Types.FPDF_PAGE,PDFiumSharp.Types.FPDF_CLIPPATH)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br /></dd><dt>clipPath</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_CLIPPATH">PDFiumSharp.Types.FPDF_CLIPPATH</a><br /></dd></dl>
 
 ## See Also
 

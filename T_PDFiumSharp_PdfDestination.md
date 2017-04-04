@@ -1,8 +1,6 @@
 # PdfDestination Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.PdfDestination"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_PDFiumSharp_Types_NativeWrapper_1">PDFiumSharp.Types.NativeWrapper</a>(<a href="T_PDFiumSharp_Types_FPDF_DEST">FPDF_DEST</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;PDFiumSharp.PdfDestination<br />

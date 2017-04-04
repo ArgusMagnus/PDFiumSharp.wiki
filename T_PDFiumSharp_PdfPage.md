@@ -1,8 +1,6 @@
 # PdfPage Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.PdfPage"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_PDFiumSharp_Types_NativeWrapper_1">PDFiumSharp.Types.NativeWrapper</a>(<a href="T_PDFiumSharp_Types_FPDF_PAGE">FPDF_PAGE</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;PDFiumSharp.PdfPage<br />

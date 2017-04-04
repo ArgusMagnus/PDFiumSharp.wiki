@@ -16,7 +16,7 @@ public IFSDK_PAUSE(
 
 
 #### Parameters
-&nbsp;<dl><dt>needToPause</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(<a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>)<br />\[Missing <param name="needToPause"/> documentation for "M:PDFiumSharp.Types.IFSDK_PAUSE.#ctor(System.Func{System.Boolean})"\]</dd></dl>
+&nbsp;<dl><dt>needToPause</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bb534960" target="_blank">System.Func</a>(<a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>)<br /></dd></dl>
 
 ## See Also
 

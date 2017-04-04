@@ -1,8 +1,6 @@
 # PDFium.FPDFBookmark_GetAction Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetAction(PDFiumSharp.Types.FPDF_BOOKMARK)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static FPDF_ACTION FPDFBookmark_GetAction(
 
 
 #### Parameters
-&nbsp;<dl><dt>bookmark</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_BOOKMARK">PDFiumSharp.Types.FPDF_BOOKMARK</a><br />\[Missing <param name="bookmark"/> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetAction(PDFiumSharp.Types.FPDF_BOOKMARK)"\]</dd></dl>
+&nbsp;<dl><dt>bookmark</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_BOOKMARK">PDFiumSharp.Types.FPDF_BOOKMARK</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_ACTION">FPDF_ACTION</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFBookmark_GetAction(PDFiumSharp.Types.FPDF_BOOKMARK)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_ACTION">FPDF_ACTION</a>
 
 ## See Also
 

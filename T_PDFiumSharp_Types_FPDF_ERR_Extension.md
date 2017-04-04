@@ -1,8 +1,6 @@
 # FPDF_ERR_Extension Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.FPDF_ERR_Extension"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;PDFiumSharp.Types.FPDF_ERR_Extension<br />

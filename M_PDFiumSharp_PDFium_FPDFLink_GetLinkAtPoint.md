@@ -1,8 +1,6 @@
 # PDFium.FPDFLink_GetLinkAtPoint Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFLink_GetLinkAtPoint(PDFiumSharp.Types.FPDF_PAGE,System.Double,System.Double)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -18,10 +16,10 @@ public static FPDF_LINK FPDFLink_GetLinkAtPoint(
 
 
 #### Parameters
-&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br />\[Missing <param name="page"/> documentation for "M:PDFiumSharp.PDFium.FPDFLink_GetLinkAtPoint(PDFiumSharp.Types.FPDF_PAGE,System.Double,System.Double)"\]</dd><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="x"/> documentation for "M:PDFiumSharp.PDFium.FPDFLink_GetLinkAtPoint(PDFiumSharp.Types.FPDF_PAGE,System.Double,System.Double)"\]</dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="y"/> documentation for "M:PDFiumSharp.PDFium.FPDFLink_GetLinkAtPoint(PDFiumSharp.Types.FPDF_PAGE,System.Double,System.Double)"\]</dd></dl>
+&nbsp;<dl><dt>page</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">PDFiumSharp.Types.FPDF_PAGE</a><br /></dd><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br /></dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_LINK">FPDF_LINK</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFLink_GetLinkAtPoint(PDFiumSharp.Types.FPDF_PAGE,System.Double,System.Double)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_LINK">FPDF_LINK</a>
 
 ## See Also
 

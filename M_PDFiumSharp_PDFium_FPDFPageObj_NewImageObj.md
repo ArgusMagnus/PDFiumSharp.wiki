@@ -1,8 +1,6 @@
 # PDFium.FPDFPageObj_NewImageObj Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_NewImageObj(PDFiumSharp.Types.FPDF_DOCUMENT)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static FPDF_PAGEOBJECT FPDFPageObj_NewImageObj(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_NewImageObj(PDFiumSharp.Types.FPDF_DOCUMENT)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_PAGEOBJECT">FPDF_PAGEOBJECT</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFPageObj_NewImageObj(PDFiumSharp.Types.FPDF_DOCUMENT)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_PAGEOBJECT">FPDF_PAGEOBJECT</a>
 
 ## See Also
 

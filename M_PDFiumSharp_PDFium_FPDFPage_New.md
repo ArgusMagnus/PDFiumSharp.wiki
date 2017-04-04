@@ -1,8 +1,6 @@
 # PDFium.FPDFPage_New Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFPage_New(PDFiumSharp.Types.FPDF_DOCUMENT,System.Int32,System.Double,System.Double)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -19,10 +17,10 @@ public static FPDF_PAGE FPDFPage_New(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_New(PDFiumSharp.Types.FPDF_DOCUMENT,System.Int32,System.Double,System.Double)"\]</dd><dt>page_index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="page_index"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_New(PDFiumSharp.Types.FPDF_DOCUMENT,System.Int32,System.Double,System.Double)"\]</dd><dt>width</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="width"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_New(PDFiumSharp.Types.FPDF_DOCUMENT,System.Int32,System.Double,System.Double)"\]</dd><dt>height</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br />\[Missing <param name="height"/> documentation for "M:PDFiumSharp.PDFium.FPDFPage_New(PDFiumSharp.Types.FPDF_DOCUMENT,System.Int32,System.Double,System.Double)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd><dt>page_index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd><dt>width</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br /></dd><dt>height</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/643eft0t" target="_blank">System.Double</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">FPDF_PAGE</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFPage_New(PDFiumSharp.Types.FPDF_DOCUMENT,System.Int32,System.Double,System.Double)"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_PAGE">FPDF_PAGE</a>
 
 ## See Also
 

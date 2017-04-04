@@ -3,7 +3,7 @@
 
 Renders the page to a BitmapImage
 
-**Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp.Xwt (in PDFiumSharp.Xwt.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp.Xwt (in PDFiumSharp.Xwt.dll) Version: 0.1.0.0 (1.0.0.0)
 
 ## Syntax
 

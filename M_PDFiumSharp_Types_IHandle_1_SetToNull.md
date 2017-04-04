@@ -1,8 +1,6 @@
 # IHandle(*T*).SetToNull Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.Types.IHandle`1.SetToNull"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -14,7 +12,7 @@ T SetToNull()
 
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_IHandle_1">*T*</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.Types.IHandle`1.SetToNull"\]
+Type: <a href="T_PDFiumSharp_Types_IHandle_1">*T*</a>
 
 ## See Also
 

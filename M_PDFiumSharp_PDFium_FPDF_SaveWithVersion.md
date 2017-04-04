@@ -1,8 +1,6 @@
 # PDFium.FPDF_SaveWithVersion Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveWithVersion(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_FILEWRITE,PDFiumSharp.SaveFlags,System.Int32)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -19,10 +17,10 @@ public static bool FPDF_SaveWithVersion(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveWithVersion(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_FILEWRITE,PDFiumSharp.SaveFlags,System.Int32)"\]</dd><dt>fileWrite</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_FILEWRITE">PDFiumSharp.Types.FPDF_FILEWRITE</a><br />\[Missing <param name="fileWrite"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveWithVersion(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_FILEWRITE,PDFiumSharp.SaveFlags,System.Int32)"\]</dd><dt>flags</dt><dd>Type: <a href="T_PDFiumSharp_SaveFlags">PDFiumSharp.SaveFlags</a><br />\[Missing <param name="flags"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveWithVersion(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_FILEWRITE,PDFiumSharp.SaveFlags,System.Int32)"\]</dd><dt>fileVersion</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="fileVersion"/> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveWithVersion(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_FILEWRITE,PDFiumSharp.SaveFlags,System.Int32)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd><dt>fileWrite</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_FILEWRITE">PDFiumSharp.Types.FPDF_FILEWRITE</a><br /></dd><dt>flags</dt><dd>Type: <a href="T_PDFiumSharp_SaveFlags">PDFiumSharp.SaveFlags</a><br /></dd><dt>fileVersion</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_SaveWithVersion(PDFiumSharp.Types.FPDF_DOCUMENT,PDFiumSharp.Types.FPDF_FILEWRITE,PDFiumSharp.SaveFlags,System.Int32)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
 ## See Also
 

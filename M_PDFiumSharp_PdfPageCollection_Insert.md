@@ -18,10 +18,10 @@ public bool Insert(
 
 
 #### Parameters
-&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="index"/> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,PDFiumSharp.PdfDocument,System.Int32[])"\]</dd><dt>sourceDocument</dt><dd>Type: <a href="T_PDFiumSharp_PdfDocument">PDFiumSharp.PdfDocument</a><br />\[Missing <param name="sourceDocument"/> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,PDFiumSharp.PdfDocument,System.Int32[])"\]</dd><dt>srcPageIndices</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a>[]<br />\[Missing <param name="srcPageIndices"/> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,PDFiumSharp.PdfDocument,System.Int32[])"\]</dd></dl>
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br /></dd><dt>sourceDocument</dt><dd>Type: <a href="T_PDFiumSharp_PdfDocument">PDFiumSharp.PdfDocument</a><br /></dd><dt>srcPageIndices</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a>[]<br /></dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PdfPageCollection.Insert(System.Int32,PDFiumSharp.PdfDocument,System.Int32[])"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
 ## See Also
 

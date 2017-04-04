@@ -1,8 +1,4 @@
 # PDFiumSharp Namespace
- 
-
-\[Missing <summary> documentation for "N:PDFiumSharp"\]
-
 
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_PdfAction">PdfAction</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_PdfBookmark">PdfBookmark</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_PdfDestination">PdfDestination</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_PdfDestinationCollection">PdfDestinationCollection</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_PdfDocument">PdfDocument</a></td><td /></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_PDFiumSharp_PDFium">PDFium</a></td><td>

@@ -1,8 +1,6 @@
 # IHandle(*T*) Interface
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.IHandle`1"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -15,7 +13,7 @@ public interface IHandle<T>
 
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:PDFiumSharp.Types.IHandle`1"\]</dd></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd /></dl>&nbsp;
 The IHandle(T) type exposes the following members.
 
 

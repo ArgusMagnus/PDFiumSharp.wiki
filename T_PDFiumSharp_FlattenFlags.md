@@ -1,8 +1,6 @@
 # FlattenFlags Enumeration
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.FlattenFlags"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax

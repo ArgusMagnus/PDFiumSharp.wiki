@@ -1,8 +1,6 @@
 # PDFium.FPDFDest_GetLocationInPage Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -22,10 +20,10 @@ public static bool FPDFDest_GetLocationInPage(
 
 
 #### Parameters
-&nbsp;<dl><dt>dest</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DEST">PDFiumSharp.Types.FPDF_DEST</a><br />\[Missing <param name="dest"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd><dt>hasXCoord</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="hasXCoord"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd><dt>hasYCoord</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="hasYCoord"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd><dt>hasZoom</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="hasZoom"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="x"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="y"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd><dt>zoom</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br />\[Missing <param name="zoom"/> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]</dd></dl>
+&nbsp;<dl><dt>dest</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DEST">PDFiumSharp.Types.FPDF_DEST</a><br /></dd><dt>hasXCoord</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br /></dd><dt>hasYCoord</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br /></dd><dt>hasZoom</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br /></dd><dt>x</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd><dt>y</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd><dt>zoom</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3www918f" target="_blank">System.Single</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDFDest_GetLocationInPage(PDFiumSharp.Types.FPDF_DEST,System.Boolean@,System.Boolean@,System.Boolean@,System.Single@,System.Single@,System.Single@)"\]
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>
 
 ## See Also
 

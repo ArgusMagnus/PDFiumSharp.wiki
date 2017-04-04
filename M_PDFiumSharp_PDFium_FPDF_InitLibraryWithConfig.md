@@ -16,7 +16,7 @@ public static void FPDF_InitLibraryWithConfig(
 
 
 #### Parameters
-&nbsp;<dl><dt>config</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_LIBRARY_CONFIG">PDFiumSharp.Types.FPDF_LIBRARY_CONFIG</a><br />\[Missing <param name="config"/> documentation for "M:PDFiumSharp.PDFium.FPDF_InitLibraryWithConfig(PDFiumSharp.Types.FPDF_LIBRARY_CONFIG@)"\]</dd></dl>
+&nbsp;<dl><dt>config</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_LIBRARY_CONFIG">PDFiumSharp.Types.FPDF_LIBRARY_CONFIG</a><br /></dd></dl>
 
 ## Remarks
 You have to call this function before you can call any PDF processing functions.

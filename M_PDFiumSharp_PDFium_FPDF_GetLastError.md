@@ -14,7 +14,7 @@ public static FPDF_ERR FPDF_GetLastError()
 
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_Types_FPDF_ERR">FPDF_ERR</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_GetLastError"\]
+Type: <a href="T_PDFiumSharp_Types_FPDF_ERR">FPDF_ERR</a>
 
 ## Remarks
 If the previous SDK call succeeded, the return value of this function is not defined.

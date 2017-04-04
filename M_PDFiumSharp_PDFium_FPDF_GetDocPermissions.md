@@ -1,8 +1,6 @@
 # PDFium.FPDF_GetDocPermissions Method 
  
 
-\[Missing <summary> documentation for "M:PDFiumSharp.PDFium.FPDF_GetDocPermissions(PDFiumSharp.Types.FPDF_DOCUMENT)"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax
@@ -16,10 +14,10 @@ public static DocumentPermissions FPDF_GetDocPermissions(
 
 
 #### Parameters
-&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br />\[Missing <param name="document"/> documentation for "M:PDFiumSharp.PDFium.FPDF_GetDocPermissions(PDFiumSharp.Types.FPDF_DOCUMENT)"\]</dd></dl>
+&nbsp;<dl><dt>document</dt><dd>Type: <a href="T_PDFiumSharp_Types_FPDF_DOCUMENT">PDFiumSharp.Types.FPDF_DOCUMENT</a><br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_PDFiumSharp_DocumentPermissions">DocumentPermissions</a><br />\[Missing <returns> documentation for "M:PDFiumSharp.PDFium.FPDF_GetDocPermissions(PDFiumSharp.Types.FPDF_DOCUMENT)"\]
+Type: <a href="T_PDFiumSharp_DocumentPermissions">DocumentPermissions</a>
 
 ## See Also
 

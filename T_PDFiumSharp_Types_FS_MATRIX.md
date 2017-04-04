@@ -1,8 +1,6 @@
 # FS_MATRIX Structure
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.Types.FS_MATRIX"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp_Types">PDFiumSharp.Types</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax

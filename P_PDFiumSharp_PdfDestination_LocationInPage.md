@@ -1,8 +1,6 @@
 # PdfDestination.LocationInPage Property 
  
 
-\[Missing <summary> documentation for "P:PDFiumSharp.PdfDestination.LocationInPage"\]
-
 **Namespace:**&nbsp;<a href="N_PDFiumSharp">PDFiumSharp</a><br />**Assembly:**&nbsp;PDFiumSharp (in PDFiumSharp.dll) Version: 1.0.0
 
 ## Syntax

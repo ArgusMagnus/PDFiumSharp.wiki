@@ -1,8 +1,6 @@
 # PDFiumException Class
  
 
-\[Missing <summary> documentation for "T:PDFiumSharp.PDFiumException"\]
-
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/c18k6c59" target="_blank">System.Exception</a><br />&nbsp;&nbsp;&nbsp;&nbsp;PDFiumSharp.PDFiumException<br />

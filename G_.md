@@ -3,12 +3,10 @@
 # Namespaces<span id="PageHeader"> </span>
  
 
-\[Missing &lt;summary&gt; documentation for "G:"\]
-
 
 ## Namespaces
 
  <table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="G_PDFiumSharp">PDFiumSharp</a></td><td>
-
+ 
 </td></tr></table> 
 </document>
